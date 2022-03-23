@@ -16,7 +16,7 @@
 ## 電源の投入
 9V乾電池を接続すると、電源が投入されます。<br>
 
-<div style=" font-size: large; color: red; text-shadow: 1px 1px #FFF, -1px -1px 0 #FFF, 1px -1px 0 #FFF, -1px 1px 0 #FFF, 0px 1px 0 #FFF; 0px -1px 0 #FFF, -1px 0px 0 #FFF; 1px 0px 0 #FFF;">
+<div style=" style: ;color: red;">
 火花が散る、煙が出る、電線が外れる等の異常が見られた場合は、すぐに乾電池を取り外してください。
 </div>
 
