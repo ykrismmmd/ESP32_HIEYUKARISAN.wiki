@@ -29,12 +29,14 @@
 >「WiFi接続がタイムアウトしました。アクセスポイントモードに切り替えます。」
 ## WiFi設定
 環境に応じて、WiFI設定を行います。
+
 ### 既設APに接続する場合
 スマートフォン、タブレットまたはPCの無線LAN接続設定から、
-> SSID「HIEYUKARI」
+> SSID「HIEYUKARI_SETTEI_ESP32」
 
 を探します。
 
+![Screenshot_20220324-100730](https://user-images.githubusercontent.com/54070669/159830873-2af0f4d7-08c8-41b4-bd24-5ff3f889861a.jpg)
 
 ### テザリングで接続する場合
 
