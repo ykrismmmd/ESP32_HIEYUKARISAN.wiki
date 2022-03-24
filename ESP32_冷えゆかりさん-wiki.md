@@ -34,9 +34,8 @@
 スマートフォン、タブレットまたはPCの無線LAN接続設定から、
 > SSID「HIEYUKARI_SETTEI_ESP32」
 
-を探します。
-
-![Screenshot_20220324-100730](https://user-images.githubusercontent.com/54070669/159830873-2af0f4d7-08c8-41b4-bd24-5ff3f889861a.jpg)
+を探します。  
+<img src="https://user-images.githubusercontent.com/54070669/159830873-2af0f4d7-08c8-41b4-bd24-5ff3f889861a.jpg" width="320px">
 
 ### テザリングで接続する場合
 
