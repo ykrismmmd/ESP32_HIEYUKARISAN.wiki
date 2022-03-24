@@ -34,12 +34,19 @@
 スマートフォン、タブレットまたはPCの無線LAN接続設定から、
 > SSID「HIEYUKARI_SETTEI_ESP32」
 を探します。  
-><img src="https://user-images.githubusercontent.com/54070669/159830873-2af0f4d7-08c8-41b4-bd24-5ff3f889861a.jpg" width="320px">
+<img src="https://user-images.githubusercontent.com/54070669/159830873-2af0f4d7-08c8-41b4-bd24-5ff3f889861a.jpg" width="320px">
 
 
+>当該ネットワークに接続すると、WiFi設定画面が表示されます。
+<img src="https://user-images.githubusercontent.com/54070669/159852802-4548b874-5500-4316-a0dc-4f436e31beb1.jpg" width="320px">
 
->当該ネットワークに接続すると、WiFi設定画面が表示されます。  
-><img src="https://user-images.githubusercontent.com/54070669/159852802-4548b874-5500-4316-a0dc-4f436e31beb1.jpg" width="320px">
+
+>「WiFi設定開始」ボタンをタップして、WiFiアクセスポイント設定画面を開きます。  
+<img src="https://user-images.githubusercontent.com/54070669/159853274-29012b26-759a-4872-b9ac-5252c9570ff6.jpg" width="320px">
+
+
+>「SSID」のドロップダウンリストをタップして、接続したいアクセスポイントのSSIDを選択します。  
+<img src="https://user-images.githubusercontent.com/54070669/159861756-e3b099ee-4bc9-46e7-a30e-c9c83dc6b022.jpg" width="320px">
 
 
 ### テザリングで接続する場合
