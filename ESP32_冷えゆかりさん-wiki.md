@@ -49,6 +49,14 @@
 <img src="https://user-images.githubusercontent.com/54070669/159861756-e3b099ee-4bc9-46e7-a30e-c9c83dc6b022.jpg" width="320px">
 
 
+>「Password」にアクセスポイントのパスワードを入力し、「設定」ボタンをタップします。  
+<img src="https://user-images.githubusercontent.com/54070669/159862726-8c326c6f-ef3e-457b-b7c8-c785d9bbf4dc.jpg" width="320px">
+
+
+>「設定を適用して再起動」ボタンをタップします。  
+<img src="https://user-images.githubusercontent.com/54070669/159863352-fba07283-5950-4079-a394-c3ce335d95e9.jpg" width="320px">
+
+
 ### テザリングで接続する場合
 
 ## NTPによる時刻同期
